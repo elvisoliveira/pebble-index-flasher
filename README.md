@@ -21,9 +21,9 @@ Depending on the state, it offers the right button: install the custom firmware
 or enter recovery mode. You tap a button and the app handles the rest, telling
 you when to bring the ring closer or press its button.
 
-The ring is never "stuck": to get back to the official firmware, put the ring in
-failsafe and open the official app — it syncs and reinstalls the factory
-firmware on its own.
+To get back to the official firmware, put the ring in failsafe and open the
+official app (see
+[Recovering a stock ring](https://github.com/elvisoliveira/pebble-index-flasher/wiki/Recovering-a-stock-ring)).
 
 ## Works offline
 
@@ -32,7 +32,8 @@ leaves the phone. You can use it even in airplane mode.
 
 ## Install
 
-Download the latest `.apk` from [Releases](../../releases) and install it on the
+Download the latest `.apk` from
+[Releases](https://github.com/elvisoliveira/pebble-index-flasher/releases) and install it on the
 phone (Android 12 or newer). You will need to allow "install from unknown
 sources".
 
@@ -55,10 +56,7 @@ tag).
 
 ## Documentation
 
-The [project wiki](https://github.com/elvisoliveira/pebble-index-flasher/wiki) covers the
-protocol and the mechanics: [Telesto](https://github.com/elvisoliveira/pebble-index-flasher/wiki/Telesto),
-[how firmware gets onto the ring](https://github.com/elvisoliveira/pebble-index-flasher/wiki/How-firmware-gets-onto-the-ring),
-and [recovering a stock ring](https://github.com/elvisoliveira/pebble-index-flasher/wiki/Recovering-a-stock-ring).
-
-The ring's hardware and boot process are documented in the
+The [wiki](https://github.com/elvisoliveira/pebble-index-flasher/wiki) covers how the app
+tells the firmwares apart, how firmware gets onto the ring, recovery, and the Telesto
+protocol. The ring's hardware and boot process are in the
 [firmware wiki](https://github.com/elvisoliveira/pebble-index-cfw/wiki).
